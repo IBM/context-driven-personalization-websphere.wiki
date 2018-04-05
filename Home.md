@@ -42,7 +42,7 @@ The intended audience for this journey are architects and senior developers who 
 
 # Flow
 
-![](doc/source/images/journey1_architecture.PNG)
+![](https://github.com/IBM/context-driven-personalization-websphere/blob/master/doc/source/images/journey1_architecture.PNG)
 
 1. User initiates search in WCS storefront
 
