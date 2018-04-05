@@ -45,11 +45,17 @@ The intended audience for this journey are architects and senior developers who 
 ![](doc/source/images/journey1_architecture.PNG)
 
 1.User initiates search in WCS storefront
+
 2.User profile data is exported from WCS to a file repository
+
 3.Order data is exported from WCS to a file repository
+
 4.User profile data is imported into PCI from the file repository, for analysis.
+
 5.Order data is imported into PCI from the file repository, for analysis.
+
 6.The PCI models establish affinity for each user across various categories based on the order data from WebSphere Commerce. The User data enriched with scores and affinity attributes is churned out from PCI.
+
 7.This user-affinity data from PCI is fed into WebSphere Commerce and used to enrich the existing search – the affinity data is used to filter the search results.
 
 # Included components
@@ -61,6 +67,7 @@ The intended audience for this journey are architects and senior developers who 
 # Featured technologies
 
 1.[Data Science](https://developer.ibm.com/code/technologies/data-science/): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
+
 2.[Java](https://developer.ibm.com/code/technologies/java/): A secure Object-oriented programming language, used to build applications. IBM Websphere Commerce is built using Java script, Java Server Pages and Java programming language.
 
 # Blog
