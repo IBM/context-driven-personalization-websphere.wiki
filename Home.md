@@ -28,7 +28,7 @@ https://github.com/IBM/context-driven-personalization-websphere
 
 # Video
 
-https://youtu.be/Hfrcdr5wU-Q
+https://youtu.be/2prJoQkySUg
 
 # Overview
 
